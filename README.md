@@ -1,23 +1,4 @@
-<img width="100%" height="600" alt="WhatsApp Image 2026-06-13 at 16 23 19" src="https://github.com/user-attachments/assets/76fc3730-8b68-41c4-88f5-d5f51f21dd3b" />
 
-  Graduando em Análise e desenvolvimento de Sistemas (UNINTER) e dedicado ao aprendizado contínuo em desenvolvimento Web com foco em Front-end.
-  
-  Este GitHub reúne projetos, desafios e estudos que refletem minha evolução como Programador e meu compromisso com o aprendizado.
-  
-  Meu objetivo é construir interfaces modernas, responsivas e acessíveis, melhorando constantemente para atuar profissionalmente como Desenvolvedor Front-end.
-  
-
-
-<div align="center">
-    <h2>
-        Minhas Habilidades 
-    </h2>
-</div>
-
-<div align="center">
-  
- ![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
- ![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 
