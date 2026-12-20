@@ -23,17 +23,6 @@ Conseguir minha primeira oportunidade como **Analista NOC (N1)** e, mais à fren
 - Wireshark
 - Zabbix
 
-## 🧪 Laboratórios
-
-Estou documentando meus laboratórios práticos de redes aqui no GitHub:
-👉 [redes-labs](LINK-DO-REPOSITORIO-QUANDO-CRIAR)
-
-## 📫 Contato
-
-- 📍 Rio de Janeiro, Brasil
-- 💼 [LinkedIn](SEU-LINK)
-- ✉️ [seu-email]
-
 </div>
 
 <div align="center">
