@@ -1,4 +1,38 @@
+# Olá, eu sou o Antônio 👋
 
+Estudante de **Redes de Computadores e Infraestrutura**, a caminho de atuar como **Analista NOC**. 🌐
+
+## 🧭 Minha história
+
+Sou técnico em refrigeração e climatização, mas sempre fui apaixonado por tecnologia e decidi migrar de área.
+
+Comecei Engenharia de Software, com foco em back-end com Java, mas percebi que não era o meu caminho. Voltei depois com Análise e Desenvolvimento de Sistemas, estudando front-end (HTML, CSS e JavaScript), e também vi que não era bem por aí.
+
+Nas duas faculdades, a disciplina que mais me chamou a atenção foi **Redes de Computadores**. Ali enxerguei meu lugar na tecnologia, e desde então venho me aprofundando cada vez mais na área.
+
+## 🎯 Objetivo
+
+Conseguir minha primeira oportunidade como **Analista NOC (N1)** e, mais à frente, evoluir para **Infraestrutura e Cloud** ☁️.
+
+## 🛠️ O que estou estudando
+
+- Cisco (Packet Tracer)
+- GNS3
+- MikroTik
+- Linux
+- Wireshark
+- Zabbix
+
+## 🧪 Laboratórios
+
+Estou documentando meus laboratórios práticos de redes aqui no GitHub:
+👉 [redes-labs](LINK-DO-REPOSITORIO-QUANDO-CRIAR)
+
+## 📫 Contato
+
+- 📍 Rio de Janeiro, Brasil
+- 💼 [LinkedIn](SEU-LINK)
+- ✉️ [seu-email]
 
 </div>
 
